@@ -111,4 +111,10 @@ This is current situation at this stage:
 > ii  linux-libc-dev:amd64                3.13.0-63.103                           amd64        Linux Kernel Headers for development
 > ii  manpages-dev                        3.54-1ubuntu1                           all          Manual pages about using GNU/Linux for development
 
+Then, we can upgrade mlt framework:
 
+    git clone https://github.com/mltframework/mlt
+
+we should get headers and some tools:
+
+    sudo apt-get install pkg-config libsox-dev libxml2-dev libfftw3-dev libsdl-dev libgtk2.0-dev libavformat-dev libswscale-dev libavdevice-dev libexif-dev libmp3lame-dev
