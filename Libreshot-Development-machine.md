@@ -1,0 +1,20 @@
+# UNDER DEVELOPMENT!!!! USE WITH CARE!!!!!
+
+# Libreshot deploy how to
+
+Suggested operating system is ubuntu 14.04 LTS
+
+Our tests are based on ubuntu LTS NetInstall (mini.iso). You can download them here:
+
+**_i386_**
+http://archive.ubuntu.com/ubuntu/dists/trusty-updates/main/installer-i386/current/images/netboot/mini.iso
+
+**_amd64_**
+http://archive.ubuntu.com/ubuntu/dists/trusty-updates/main/installer-amd64/current/images/netboot/mini.iso
+
+
+***
+
+Then, install suggested standard packages with this code:
+
+       sudo apt-get update; sudo apt-get install  build-essential openshot blender frei0r-plugins libmlt6 libav-tools frei0r-plugins-dev python-mlt swh-plugins
