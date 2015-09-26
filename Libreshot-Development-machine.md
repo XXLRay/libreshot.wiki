@@ -4,7 +4,7 @@
 
 Suggested operating system is ubuntu 14.04 LTS
 
-Our tests are based on ubuntu LTS NetInstall (mini.iso). You can download them here:
+Our tests are based on ubuntu LTS NetInstall (mini.iso) with "Manual package Selection". You can download them here:
 
 **_i386_**
 http://archive.ubuntu.com/ubuntu/dists/trusty-updates/main/installer-i386/current/images/netboot/mini.iso
