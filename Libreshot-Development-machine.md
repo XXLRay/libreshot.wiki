@@ -22,3 +22,9 @@ Then, install suggested standard packages with this code:
 at this stage, you should choose your desktop of choice. we will use lxde for our development machine:
 
     sudo apt-get install lxde
+
+Next is clone libreshot git with:
+
+    git clone https://github.com/XXLRay/libreshot.git ~/libreshot
+
+
