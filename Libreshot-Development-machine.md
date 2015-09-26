@@ -29,5 +29,86 @@ Next is clone & install libreshot git with:
     cd libreshot
     sudo python ./setup.py install
 
+Navigate to libreshot/bin/ and execute: ./libreshot-depchecker.bash 
+
+This is current situation at this stage:
+
+> ------
+>     Kernel
+> ------
+> Linux libreshot-dev 3.13.0-63-generic #103-Ubuntu SMP Fri Aug 14 21:42:59 UTC 2015 x86_64 x86_64 x86_64 GNU/Linux
+
+> Architecture
+> ------
+> x86_64
+
+> OS Version
+> ------
+> Ubuntu 14.04.3 LTS
+
+> ffmpeg/avconv Version
+> ------
+> ./libreshot-depchecker.bash: line 18: ffmpeg: command not found
+> avconv version 9.18-6:9.18-0ubuntu0.14.04.1, Copyright (c) 2000-2014 the Libav developers
+>   built on Mar 16 2015 13:19:10 with gcc 4.8 (Ubuntu 4.8.2-19ubuntu1)
+> avconv 9.18-6:9.18-0ubuntu0.14.04.1
+> libavutil     52.  3. 0 / 52.  3. 0
+> libavcodec    54. 35. 0 / 54. 35. 0
+> libavformat   54. 20. 4 / 54. 20. 4
+> libavdevice   53.  2. 0 / 53.  2. 0
+> libavfilter    3.  3. 0 /  3.  3. 0
+> libavresample  1.  0. 1 /  1.  0. 1
+> libswscale     2.  1. 1 /  2.  1. 1
+
+> openshot Version
+> ------
+> openshot	1.4.3-1.1
+
+> ffmpeg/avconv Version
+> ------
+> dpkg-query: no packages found matching ffmpeg
+> libav-tools	6:9.18-0ubuntu0.14.04.1
+
+> melt / mlt Version
+> ------
+> melt 0.9.0
+
+> MLT libraries
+> ------
+> ii  libmlt++3                           0.9.0-3                                 amd64        MLT multimedia framework C++ wrapper (runtime)
+> ii  libmlt-data                         0.9.0-3                                 all          multimedia framework (data)
+> ii  libmlt6                             0.9.0-3                                 amd64        multimedia framework (runtime)
+
+> libav libraries
+> ------
+> ii  libav-tools                         6:9.18-0ubuntu0.14.04.1                 amd64        Multimedia player, server, encoder and transcoder
+> ii  libavcodec54:amd64                  6:9.18-0ubuntu0.14.04.1                 amd64        Libav codec library
+> ii  libavdevice53:amd64                 6:9.18-0ubuntu0.14.04.1                 amd64        Libav device handling library
+> ii  libavfilter3:amd64                  6:9.18-0ubuntu0.14.04.1                 amd64        Libav video filtering library
+> ii  libavformat54:amd64                 6:9.18-0ubuntu0.14.04.1                 amd64        Libav file format library
+> ii  libavresample1:amd64                6:9.18-0ubuntu0.14.04.1                 amd64        Libav audo resampling library
+> ii  libavutil52:amd64                   6:9.18-0ubuntu0.14.04.1                 amd64        Libav utility library
+> ------
+> Blender version
+> ------
+> Blender 2.69 (sub 0)
+> ------
+> frei0r plugins
+> ------
+> ii  frei0r-plugins                      1.1.22git20091109-1.4                   amd64        minimalistic plugin API for video effects, plugins collection
+> ii  frei0r-plugins-dev                  1.1.22git20091109-1.4                   amd64        minimalistic plugin API for video effects, header files
+> ------
+> available source packages
+
+> ------
+> ii  dpkg-dev                            1.17.5ubuntu5.4                         all          Debian package development tools
+> ii  frei0r-plugins-dev                  1.1.22git20091109-1.4                   amd64        minimalistic plugin API for video effects, header files
+> ii  libc-dev-bin                        2.19-0ubuntu6.6                         amd64        Embedded GNU C Library: Development binaries
+> ii  libc6-dev:amd64                     2.19-0ubuntu6.6                         amd64        Embedded GNU C Library: Development Libraries and Header Files
+> ii  libgcc-4.8-dev:amd64                4.8.4-2ubuntu1~14.04                    amd64        GCC support library (development files)
+> ii  libspnav0                           0.2.2-1ubuntu1                          amd64        Library to access 3D-input-devices (development files)
+> ii  libstdc++-4.8-dev:amd64             4.8.4-2ubuntu1~14.04                    amd64        GNU Standard C++ Library v3 (development files)
+> ii  linux-libc-dev:amd64                3.13.0-63.103                           amd64        Linux Kernel Headers for development
+> ii  manpages-dev                        3.54-1ubuntu1                           all          Manual pages about using GNU/Linux for development
 
 
