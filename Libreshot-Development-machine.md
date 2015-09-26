@@ -17,4 +17,4 @@ http://archive.ubuntu.com/ubuntu/dists/trusty-updates/main/installer-amd64/curre
 
 Then, install suggested standard packages with this code:
 
-       sudo apt-get update; sudo apt-get install  build-essential openshot blender frei0r-plugins libmlt6 libav-tools frei0r-plugins-dev python-mlt swh-plugins
+       sudo apt-get update; sudo apt-get install  build-essential openshot blender frei0r-plugins libmlt6 libav-tools frei0r-plugins-dev python-mlt swh-plugins git
