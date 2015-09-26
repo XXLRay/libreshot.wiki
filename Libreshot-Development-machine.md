@@ -23,8 +23,11 @@ at this stage, you should choose your desktop of choice. we will use lxde for ou
 
     sudo apt-get install lxde
 
-Next is clone libreshot git with:
+Next is clone & install libreshot git with:
 
     git clone https://github.com/XXLRay/libreshot.git ~/libreshot
+    cd libreshot
+    sudo python ./setup.py install
+
 
 
