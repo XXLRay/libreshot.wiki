@@ -118,3 +118,9 @@ Then, we can upgrade mlt framework:
 we should get headers and some tools:
 
     sudo apt-get install pkg-config libsox-dev libxml2-dev libfftw3-dev libsdl-dev libgtk2.0-dev libavformat-dev libswscale-dev libavdevice-dev libexif-dev libmp3lame-dev
+
+then, compile
+
+    ./configure
+    make
+    sudo make install
