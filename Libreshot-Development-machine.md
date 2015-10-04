@@ -124,3 +124,7 @@ then, compile
     ./configure
     make
     sudo make install
+
+
+Another Tips:
+Using virtual machine has benefits, but also caveats. Working with VirtualBox, is a good thing to connect using x11 forwarding to avoid configuration at the VM. Here's how: http://unix.stackexchange.com/questions/12755/how-to-forward-x-over-ssh-from-ubuntu-machine
