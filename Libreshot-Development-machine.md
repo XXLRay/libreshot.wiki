@@ -17,7 +17,7 @@ http://archive.ubuntu.com/ubuntu/dists/trusty-updates/main/installer-amd64/curre
 
 Then, install suggested standard packages with this code:
 
-       sudo apt-get update; sudo apt-get install  build-essential openshot blender frei0r-plugins libmlt6 libav-tools frei0r-plugins-dev python-mlt swh-plugins git
+       sudo apt-get update; sudo apt-get install  build-essential openshot blender frei0r-plugins libmlt6 libav-tools frei0r-plugins-dev python-mlt swh-plugins git inkscape
 
 at this stage, you should choose your desktop of choice. we will use lxde for our development machine:
 
