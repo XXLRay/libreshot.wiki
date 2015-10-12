@@ -97,12 +97,14 @@ This is current situation at this stage:
 > ------
 > frei0r plugins
 > ------
+
 > ii  frei0r-plugins                      1.1.22git20091109-1.4                   amd64        minimalistic plugin API for video effects, plugins collection
 > ii  frei0r-plugins-dev                  1.1.22git20091109-1.4                   amd64        minimalistic plugin API for video effects, header files
-> ------
-> available source packages
 
 > ------
+> available source packages
+> ------
+
 > ii  dpkg-dev                            1.17.5ubuntu5.4                         all          Debian package development tools
 > ii  frei0r-plugins-dev                  1.1.22git20091109-1.4                   amd64        minimalistic plugin API for video effects, header files
 > ii  libc-dev-bin                        2.19-0ubuntu6.6                         amd64        Embedded GNU C Library: Development binaries
