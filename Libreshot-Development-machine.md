@@ -91,7 +91,9 @@ This is current situation at this stage:
 > ------
 > Blender version
 > ------
+
 Blender 2.69 (sub 0)
+
 > ------
 > frei0r plugins
 > ------
