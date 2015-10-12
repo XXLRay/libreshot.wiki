@@ -38,16 +38,20 @@ This is current situation at this stage:
 > ------
 > Linux libreshot-dev 3.13.0-63-generic #103-Ubuntu SMP Fri Aug 14 21:42:59 UTC 2015 x86_64 x86_64 x86_64 GNU/Linux
 
+> ------
 > Architecture
 > ------
 > x86_64
 
+> ------
 > OS Version
 > ------
 > Ubuntu 14.04.3 LTS
 
+> ------
 > ffmpeg/avconv Version
 > ------
+
 > ./libreshot-depchecker.bash: line 18: ffmpeg: command not found
 > avconv version 9.18-6:9.18-0ubuntu0.14.04.1, Copyright (c) 2000-2014 the Libav developers
 >   built on Mar 16 2015 13:19:10 with gcc 4.8 (Ubuntu 4.8.2-19ubuntu1)
@@ -60,27 +64,37 @@ This is current situation at this stage:
 > libavresample  1.  0. 1 /  1.  0. 1
 > libswscale     2.  1. 1 /  2.  1. 1
 
+> ------
 > openshot Version
 > ------
+
 > openshot	1.4.3-1.1
 
+> ------
 > ffmpeg/avconv Version
 > ------
+
 > dpkg-query: no packages found matching ffmpeg
 > libav-tools	6:9.18-0ubuntu0.14.04.1
 
+> ------
 > melt / mlt Version
 > ------
+
 > melt 0.9.0
 
+> ------
 > MLT libraries
 > ------
+
 > ii  libmlt++3                           0.9.0-3                                 amd64        MLT multimedia framework C++ wrapper (runtime)
 > ii  libmlt-data                         0.9.0-3                                 all          multimedia framework (data)
 > ii  libmlt6                             0.9.0-3                                 amd64        multimedia framework (runtime)
 
+> ------
 > libav libraries
 > ------
+
 > ii  libav-tools                         6:9.18-0ubuntu0.14.04.1                 amd64        Multimedia player, server, encoder and transcoder
 > ii  libavcodec54:amd64                  6:9.18-0ubuntu0.14.04.1                 amd64        Libav codec library
 > ii  libavdevice53:amd64                 6:9.18-0ubuntu0.14.04.1                 amd64        Libav device handling library
@@ -92,11 +106,11 @@ This is current situation at this stage:
 > Blender version
 > ------
 
-> Blender 2.69 (sub 0)
+> Blender 2.69 (sub -0)
 
-> ------
+> -------
 > frei0r plugins
-> ------
+> -------
 
 > ii  frei0r-plugins                      1.1.22git20091109-1.4                   amd64        minimalistic plugin API for video effects, plugins collection
 > ii  frei0r-plugins-dev                  1.1.22git20091109-1.4                   amd64        minimalistic plugin API for video effects, header files
@@ -116,7 +130,7 @@ This is current situation at this stage:
 > ii  manpages-dev                        3.54-1ubuntu1                           all          Manual pages about using GNU/Linux for development
 
 
-> UNDER CONSTRUCTION! 
+UNDER CONSTRUCTION! 
 
 Then, we can upgrade mlt framework:
 
