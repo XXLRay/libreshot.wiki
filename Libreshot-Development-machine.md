@@ -91,7 +91,7 @@ This is current situation at this stage:
 > ------
 > Blender version
 > ------
-> Blender 2.69 (sub 0)
+Blender 2.69 (sub 0)
 > ------
 > frei0r plugins
 > ------
@@ -110,6 +110,9 @@ This is current situation at this stage:
 > ii  libstdc++-4.8-dev:amd64             4.8.4-2ubuntu1~14.04                    amd64        GNU Standard C++ Library v3 (development files)
 > ii  linux-libc-dev:amd64                3.13.0-63.103                           amd64        Linux Kernel Headers for development
 > ii  manpages-dev                        3.54-1ubuntu1                           all          Manual pages about using GNU/Linux for development
+
+
+> UNDER CONSTRUCTION! 
 
 Then, we can upgrade mlt framework:
 
