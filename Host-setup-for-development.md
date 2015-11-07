@@ -1,4 +1,4 @@
-Suggested host setup for libreshot development guidelines:
+**Suggested host setup for libreshot development guidelines:**
 
 **OS:** 14.04 LTS
 
