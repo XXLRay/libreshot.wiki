@@ -30,7 +30,7 @@ In order to launch a debug sesion copy pysrc eclipse's folder to:
 
 modify bin\openshot to include:
 
-    sys.path.append('/media/sf_libreshot/PYDEV/pysrc/')
+    sys.path.append('/libreshot/PYDEV/pysrc/')
     import pydevd
     pydevd.settrace('W.X.Y.Z')
 
