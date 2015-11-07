@@ -20,11 +20,11 @@ Projects for sharing with developer team should be created under /libreshot/
 - suggested link as: /libreshot/
 - host path shared: /libreshot/
 
-Path on the host is undefined, for example you can use a standard folder, a link or a nfs mount, for example.
+Path on the host is undefined, for example you can use a standard folder, a link or a nfs mount...
 
-use /libreshot/ for input and project files whenever possible. Mandatory for sharing purposes
+use /libreshot/ for input and project files whenever possible. Mandatory for sharing purposes...
 
-In order to launch a debug sesion copy pysrc folder to:
+In order to launch a debug sesion copy pysrc eclipse's folder to:
 
 /libreshot/PYDEV/pysrc
 
