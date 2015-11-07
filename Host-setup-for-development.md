@@ -1,11 +1,11 @@
 Suggested host setup for libreshot development guidelines:
 
-OS: 14.04 LTS
+**OS:** 14.04 LTS
 
-Suggested packages:
+**Suggested packages:**
 virtualbox eclipse glade-gtk2
 
-Suggested integration for paths:
+**Suggested integration for paths:**
 link /home/libreshot to your own profile
 
 Eclipse suggested config:
