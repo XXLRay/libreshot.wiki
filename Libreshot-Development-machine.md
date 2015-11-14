@@ -138,16 +138,16 @@ Using virtual machine has benefits, but also caveats. Working with VirtualBox, i
 It seems that mlt libraries higher than 0.9.0 breaks some components of libreshot, therefore, we suggest to downgrade to LTS mlt libraries, using the following method:
 
 
-> sudo sed -i 's/wily/trusty/g' /etc/apt/sources.list
-> sudo apt-get update
-> sudo apt-get purge libmlt-data libmlt6 libmlt++3 python-mlt
-> sudo apt-get install libmlt-data libmlt6 libmlt++3 python-mlt
-> sudo echo "libmlt6 hold" | sudo dpkg --set-selections
-> sudo echo "libmlt-data hold" | sudo dpkg --set-selections
-> sudo echo "libmlt++3 hold" | sudo dpkg --set-selections
-> sudo echo "python-mlt hold" | sudo dpkg --set-selections
-> sudo sed -i 's/trusty/wily/g' /etc/apt/sources.list
-> sudo apt-get update
-> sudo apt-get upgrade
-> sudo apt-get install libqt5gui5 libqt5xml5 libqt5svg5
+    sudo sed -i 's/wily/trusty/g' /etc/apt/sources.list
+    sudo apt-get update
+    sudo apt-get purge libmlt-data libmlt6 libmlt++3 python-mlt
+    sudo apt-get install libmlt-data libmlt6 libmlt++3 python-mlt
+    sudo echo "libmlt6 hold" | sudo dpkg --set-selections
+    sudo echo "libmlt-data hold" | sudo dpkg --set-selections
+    sudo echo "libmlt++3 hold" | sudo dpkg --set-selections
+    sudo echo "python-mlt hold" | sudo dpkg --set-selections
+    sudo sed -i 's/trusty/wily/g' /etc/apt/sources.list
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get install libqt5gui5 libqt5xml5 libqt5svg5
 
