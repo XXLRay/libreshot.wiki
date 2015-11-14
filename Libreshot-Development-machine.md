@@ -129,23 +129,25 @@ This is current situation at this stage:
 > ii  linux-libc-dev:amd64                3.13.0-63.103                           amd64        Linux Kernel Headers for development
 > ii  manpages-dev                        3.54-1ubuntu1                           all          Manual pages about using GNU/Linux for development
 
-
-UNDER CONSTRUCTION! 
-
-Then, we can upgrade mlt framework:
-
-    git clone https://github.com/mltframework/mlt
-
-we should get headers and some tools:
-
-    sudo apt-get install pkg-config libsox-dev libxml2-dev libfftw3-dev libsdl-dev libgtk2.0-dev libavformat-dev libswscale-dev libavdevice-dev libexif-dev libmp3lame-dev
-
-then, compile
-
-    ./configure
-    make
-    sudo make install
-
-
 Another Tips:
 Using virtual machine has benefits, but also caveats. Working with VirtualBox, is a good thing to connect using x11 forwarding to avoid configuration at the VM. Here's how: http://unix.stackexchange.com/questions/12755/how-to-forward-x-over-ssh-from-ubuntu-machine
+
+
+# Note for rolling release ubuntu users (14.10 , 15.04 , 15.10)...
+
+It seems that mlt libraries higher than 0.9.0 breaks some components of libreshot, therefore, we suggest to downgrade to LTS mlt libraries, using the following method:
+
+
+sudo sed -i 's/wily/trusty/g' /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get purge libmlt-data libmlt6 libmlt++3 python-mlt
+sudo apt-get install libmlt-data libmlt6 libmlt++3 python-mlt
+sudo echo "libmlt6 hold" | sudo dpkg --set-selections
+sudo echo "libmlt-data hold" | sudo dpkg --set-selections
+sudo echo "libmlt++3 hold" | sudo dpkg --set-selections
+sudo echo "python-mlt hold" | sudo dpkg --set-selections
+sudo sed -i 's/trusty/wily/g' /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install libqt5gui5 libqt5xml5 libqt5svg5
+
