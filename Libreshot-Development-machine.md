@@ -140,12 +140,13 @@ It seems that mlt libraries higher than 0.9.0 breaks some components of libresho
 
     sudo sed -i 's/wily/trusty/g' /etc/apt/sources.list
     sudo apt-get update
-    sudo apt-get purge libmlt-data libmlt6 libmlt++3 python-mlt
-    sudo apt-get install libmlt-data libmlt6 libmlt++3 python-mlt
+    sudo apt-get purge libmlt-data libmlt6 libmlt++3 python-mlt melt
+    sudo apt-get install libmlt-data libmlt6 libmlt++3 python-mlt melt
     sudo echo "libmlt6 hold" | sudo dpkg --set-selections
     sudo echo "libmlt-data hold" | sudo dpkg --set-selections
     sudo echo "libmlt++3 hold" | sudo dpkg --set-selections
     sudo echo "python-mlt hold" | sudo dpkg --set-selections
+    sudo echo "melt hold" | sudo dpkg --set-selections
     sudo sed -i 's/trusty/wily/g' /etc/apt/sources.list
     sudo apt-get update
     sudo apt-get upgrade
