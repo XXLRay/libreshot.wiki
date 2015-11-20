@@ -8,10 +8,7 @@ virtualbox eclipse glade-gtk2
 **Suggested integration for paths:**
 link /home/libreshot to your own profile
 
-**Eclipse suggested config**:    Installing Eclipse on 14.04: http://www.krizna.com/ubuntu/install-eclipse-ubuntu-14-04/
-    Pydev articles: http://www.pydev.org/manual_101_root.html
-    glade-gtk2: http://www.ucs.cam.ac.uk/docs/course-notes/unix-courses/archived/earlier/Glade/files/course.pdf
-    VirtualBox on 14.04: https://www.virtualbox.org/manual/UserManual.html
+**Eclipse suggested config:**
 pydev installed and properly configured (workspace /home/libreshot/workspace/ & project /home/libreshot/workspace/libreshot/ )
 
 Projects for sharing with developer team should be created under /libreshot/
