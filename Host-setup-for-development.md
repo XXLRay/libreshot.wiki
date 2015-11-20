@@ -44,7 +44,7 @@ where W.X.Y.Z is the ip of the pydev debug server, normally the host IP. when yo
 - Installing Eclipse on 14.04: http://www.krizna.com/ubuntu/install-eclipse-ubuntu-14-04/
 - Pydev articles: http://www.pydev.org/manual_101_root.html
 - glade-gtk2: http://www.ucs.cam.ac.uk/docs/course-notes/unix-courses/archived/earlier/Glade/files/course.pdf
-- VirtualBox on 14.04: https://www.virtualbox.org/manual/UserManual.html
+- VirtualBox: https://www.virtualbox.org/manual/UserManual.html
 
 
 
