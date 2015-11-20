@@ -36,5 +36,12 @@ modify bin\openshot to include:
 
 where W.X.Y.Z is the ip of the pydev debug server, normally the host IP. when you run libreshot it will bind to it and stop, click on resume for the program to finish its starting, suspend and investigate environment as needed.
 
+References:
+
+Installing Eclipse on 14.04: http://www.krizna.com/ubuntu/install-eclipse-ubuntu-14-04/
+Pydev articles: http://www.pydev.org/manual_101_root.html
+glade-gtk2: http://www.ucs.cam.ac.uk/docs/course-notes/unix-courses/archived/earlier/Glade/files/course.pdf
+VirtualBox on 14.04: https://www.virtualbox.org/manual/UserManual.html
+
 
 
