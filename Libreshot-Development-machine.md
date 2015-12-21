@@ -156,16 +156,18 @@ It seems that mlt libraries higher than 0.9.0 breaks some components of libresho
 
 It seems that newer versions of MLT Framework (0.9.9) fixes problems, but they're not currently available from Ubuntu repositories. This recipe will help you to install it from source:
 
-## Final Recipe for Wily - MLT GIT
+    ## Final Recipe for Wily - MLT GIT
 
-git clone https://github.com/mltframework/mlt.git ~/mlt
-git clone https://github.com/XXLRay/libreshot.git ~/libreshot
-cd ~/mlt
-./configure --swig-languages=python --prefix=/usr --enable-gpl && make
-sudo make install
-cd ~/mlt/src/swig/python/
-sudo cp mlt.py _mlt.so mlt.i /usr/lib/python2.7/
-cd ~/libreshot
-sudo ./setup.py install
+    git clone https://github.com/mltframework/mlt.git ~/mlt
+    cd ~/mlt
+    ./configure --swig-languages=python --prefix=/usr --enable-gpl && make
+    sudo make install
+    cd ~/mlt/src/swig/python/
+    sudo cp mlt.py _mlt.so mlt.i /usr/lib/python2.7/
+
+    # Libreshot installation
+    git clone https://github.com/XXLRay/libreshot.git ~/libreshot
+    cd ~/libreshot
+    sudo ./setup.py install
 
 
