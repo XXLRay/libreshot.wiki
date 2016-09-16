@@ -158,6 +158,7 @@ It seems that newer versions of MLT Framework (0.9.9) fixes problems, but they'r
 
     ## Final Recipe for Wily - MLT GIT
 
+    sudo apt-get install libpulse-dev librtaudio-dev libjack-jackd2-dev libladspa-ocaml-dev libxml2-dev 
     git clone https://github.com/mltframework/mlt.git ~/mlt
     cd ~/mlt
     ./configure --swig-languages=python --prefix=/usr --enable-gpl && make
