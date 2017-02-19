@@ -6,7 +6,7 @@ Everybody should be able to check out the code freely via:
 
 You should then be able to start libreshot by:
 
-   ~/libreshot/bin/openshot
+    ~/libreshot/bin/openshot
 
 Notify me about your github account to be added as admin who can then push to the repository. 
 
