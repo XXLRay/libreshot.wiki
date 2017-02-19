@@ -1,4 +1,7 @@
 Everybody should be able to check out the code freely via:
+
+    sudo apt-get update
+    sudo apt-get install blender frei0r-plugins libmlt6 libav-tools python-mlt git inkscape -y
     git clone https://github.com/XXLRay/libreshot.git ~/libreshot
 
 Notify me about your github account to be added as admin who can then push to the repository. 
